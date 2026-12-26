@@ -357,16 +357,7 @@ a {
 /* ===== EXTRA PREMIUM ANIMATIONS ===== */
 
 /* Scroll progress bar */
-#scrollProgress {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 0%;
-    height: 3px;
-    background: #f15a3b;
-    z-index: 9999;
-    transition: width .1s linear;
-}
+
 
 /* Header scroll effect */
 .header.scrolled {
